@@ -16,7 +16,7 @@
 
 ## 1. Visión general
 
-Brétema es un videojuego de exploración ambientado en una costa gallega cubierta por la niebla, en el que acompañamos a Lus, una pequeña farera. A lo largo de su recorrido por acantilados, playas y un puerto abandonado, deberá volver a encender las balizas para despejar poco a poco la niebla que cubre el mapa. El juego busca transmitir una sensación de misterio, melancolía y esperanza, utilizando la luz como símbolo de recuperación del entorno.
+Brétema es un videojuego de exploración ambientado en una costa gallega cubierta por la niebla, en el que acompañamos a Lus, una pequeña farera. A lo largo de su recorrido por acantilados, playas y un puerto abandonado, deberá volver a encender las balizas para despejar poco a poco la niebla que cubre el mapa.
 
 ## 2. Referencias
 
